@@ -1,2 +1,4 @@
 O programador pragmatico 
 Entendendo algoritmos 
+Código limpo
+Java para leigos
